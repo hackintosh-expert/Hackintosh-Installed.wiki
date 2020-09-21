@@ -8,7 +8,6 @@
 > * –––––––––––––––––––––––––––––––––––––––––––––
 > * ––––––––– https://hackintosh.expert/ –––––––––
 > * –––––––––––––––––––––💙–––––––––––––––––––––
-> * #hackintosh
-> * #hackintoshexpert
+
 
 > * ❗️ Our Service comes with a Guarantee and Free Support after Installation❗️ Feel free to contact us with any questions ❗️
